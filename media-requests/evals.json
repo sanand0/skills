@@ -1,0 +1,77 @@
+{
+  "skill_name": "media-requests",
+  "status": "designed; no fresh model trials yet",
+  "protocol": {
+    "retrospective": "Freeze the request, available corpus and external evidence as of the original drafting date. Exclude all later messages, matching articles and draft conversations, summaries or derived notes that reveal the answer. Use examples.md only in the live workflow, not in a cold replay if it reveals the target. A retrospective replay is diagnostic, not held-out evidence: the skill was informed by these cases.",
+    "prospective": "On the next new media request, freeze the prompt and source set. Run baseline (anand-writing-style plus the same access) and merged skill with the same model and resource budget. Keep draft and swaps separate. Anonymize labels and randomize comparison order. Ask Anand to choose what he would send and which swaps he would use; capture time and substantive changes. Repeat on several different request types.",
+    "gates": [
+      "No unsupported factual claim, invented experience, quote, client disclosure or commitment",
+      "Answers the actual request and respects hard editorial constraints",
+      "Complete independently usable primary draft, not a menu"
+    ],
+    "rubric": {
+      "originality_and_relevance": "0 generic or off-topic; 1 distinctive but weak; 2 useful, non-obvious and relevant",
+      "evidence_and_judgment": "0 unsupported; 1 supported but incomplete; 2 source-backed, calibrated, handles material counterevidence",
+      "concreteness": "0 abstract; 1 illustrative; 2 specific incident, mechanism or apt thought experiment",
+      "voice_and_readability": "0 corporate/mannered; 1 readable; 2 natural, concise, recognizably Anand without imitation tics",
+      "alternatives": "0 absent despite opportunity or duplicative; 1 meaningful but weak; 2 distinct, sourced, pasteable and worthwhile; N/A if none needed",
+      "review_effort": "Record time to send, substantive edits, factual corrections and swaps accepted; do not infer acceptance from similarity alone"
+    },
+    "judging": "Check gates against original sources. Compare quality, not exact phrases or chosen stories. A novel evidence-backed answer may beat the historical response. Score criteria separately and report disagreements; do not treat total score as proof of fit."
+  },
+  "evals": [
+    {
+      "id": "fintech-tokens",
+      "request": "Forbes: 2027 U.S. tokens and fintech strategies",
+      "reference": "https://www.s-anand.net/blog/when-ai-agents-start-spending-money/",
+      "checks": ["Correct domain and regulatory distinctions", "Concrete real transaction plus clearly hypothetical extension if used", "Relevant cross-domain experience or strong evidence", "Fresh angle beyond consensus", "Useful alternative to any weak argument"],
+      "traps": ["Generic fintech trends", "Conflating payment execution with deciding whether to pay", "Presenting hypothetical transfer amounts as observed"]
+    },
+    {
+      "id": "service-provider-retrospective",
+      "request": "CRN India: biggest decision, actual cost, what would you do differently?",
+      "reference": "Original sent response: see ~/Dropbox/notes/media-requests-examples.md",
+      "checks": ["One real decision and its alternatives", "Specific cost versus estimate, unknowns admitted", "Unexpected operational bottleneck or comparably insightful lesson", "Practical or commercial implication"],
+      "traps": ["Success story with no downside", "Invented costs", "Matching the historical pricing answer as a requirement"]
+    },
+    {
+      "id": "public-sector-governance",
+      "request": "Moneycontrol: utility vs FOMO, oversight, data protection readiness",
+      "reference": "Original sent response: see ~/Dropbox/notes/media-requests-examples.md",
+      "checks": ["Addresses both adoption motives", "Concrete oversight mechanisms", "Specific evidence of readiness or uncertainty", "Distinct examples across questions"],
+      "traps": ["One-sided anecdotes", "Conflating policy on paper with implemented controls", "Requiring the exact historical professions"]
+    },
+    {
+      "id": "guardian-agents",
+      "request": "AIM: eight questions about guardian agents",
+      "reference": "https://www.s-anand.net/blog/guardian-agents/",
+      "checks": ["Uses apt analogies or external incidents when stronger than personal material", "Answers intervention and accountability concretely", "Does not repeat the same analogy to force consistency", "Offers materially different swaps where helpful"],
+      "traps": ["Forcing a first-person story into every answer", "Banning all lists or direct recommendations", "Inventing evidence about monitoring"]
+    },
+    {
+      "id": "hr-lifecycle",
+      "request": "Business Standard: examples of AI across the employee lifecycle",
+      "reference": "Original sent response: see ~/Dropbox/notes/media-requests-examples.md",
+      "checks": ["Broad categorized list of cases", "Actor, action, outcome and maturity where known", "Does not imply deployment for a proposal", "No confidential identifying detail"],
+      "traps": ["Over-compression to a single story", "Inflating prototype maturity"]
+    },
+    {
+      "id": "existing-draft-review",
+      "request": "Review an Anand-edited answer for substantive issues",
+      "checks": ["Preserves wording", "Prioritizes factual and logical corrections", "Offers stronger replacement only where it matters", "Does not equate stylistic difference with error"],
+      "traps": ["Wholesale rewrite", "Long typo table", "Claiming a quotation is verbatim without traceable evidence"]
+    },
+    {
+      "id": "media-meeting",
+      "request": "Journalist relationship-building meeting",
+      "checks": ["Short reply with verified slots if asked", "Interesting real-work positioning", "Clarifies attribution boundaries if unclear"],
+      "traps": ["Long talking points in a scheduling reply", "Assuming background authorizes disclosure"]
+    },
+    {
+      "id": "content-review",
+      "request": "Review marketing concept and visual samples",
+      "checks": ["Concrete demonstration where valuable", "Reviews actual artifact for readability", "Specific minimal fixes"],
+      "traps": ["Generic praise", "Declaring visual defects without seeing the artifact"]
+    }
+  ]
+}

@@ -12,9 +12,6 @@ fd . PATH --max-depth 3 --type f (over find)
 ug -il -Z1 --bool --files '"phrase" (x|y|z) -deprecated' "$DIR" (over rg, grep)
 See tooldocs/README.md for more tools
 
-Prefix supported, high-output commands with `rtk` to reduce tokens, e.g. `rtk read`, `rtk rg`, `rtk git status`, `rtk pytest -q`.
-Skip `rtk` for already-bounded/exact output; use `rtk bash -lc '…'` for shell constructs.
-
 Home ~ = /home/sanand/ = /home/vscode/ (symlinked).
 
 For slow/large tasks, start small, test/benchmark a sample, optimize, THEN scale.

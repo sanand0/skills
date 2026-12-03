@@ -1,6 +1,6 @@
 ---
 name: anand-laptops
-description: Maps Anand's files and tools on graphene and Plutonium. Read before using LocalMCP2 or Remote Desktop Commander.
+description: Locate Anand's memory, files and tools on graphene and Plutonium. Use for talk/workshop prep, TDS design, ideas about his work, personalized advice, or before using LocalMCP2 or Remote Desktop Commander.
 ---
 
 # Machines
@@ -25,6 +25,7 @@ description: Maps Anand's files and tools on graphene and Plutonium. Read before
 
 - `~/code/skills/README.md`: skill index.
 - `~/code/skills/AGENTS.md`: for coding, shell, or filesystem-modification tasks.
+- **Personal context:** `~/Documents/data/memory/MEMORY.md`. Start with the current request and conversation. If they supply what you need, answer directly. For a missing past choice or preference, read the memory header and search by subject or tag. For a specific thread, time period, or current state, verify in the original thread or source. Use approved notes with the right scope and date. Check mirror freshness on Plutonium and leave `review.md` for the weekly review.
 - **Unclear or cross-source:** `uv run "$HOME/code/scripts/context.py" search '…'`, if `~/Documents/data/context/context.sqlite` exists.
   - Other subcommands: `entity`, `recent`, `open-loops`, `thread`, `style`, `assets`.
   - Hits are candidates, so deep-read the `~/...` locator.

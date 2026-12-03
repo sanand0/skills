@@ -14,3 +14,10 @@ description: Use when writing command-line scripts agents will control
   - Write errors that help agents debug.
   - Warn agents of unexpected input, data, configs, etc.
 - Document with compact, explicit instructions and examples
+
+Humans will also use it, so:
+
+- Write help, docs, errors, statuses clearly, simply, and consistently (ASD-STE-100).
+- Show the most useful, practical examples in help. Incorrect invocations show contextual error, RELEVANT help with examples.
+- Write errors that help humans understand what to do next.
+- People scan and jump while reading. Don't assume they've read up to that point. Any fragment should make full sense instantly, even standalone.
