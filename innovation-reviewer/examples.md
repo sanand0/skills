@@ -1,0 +1,29 @@
+# Examples
+
+These are real Innovation Team demos, Oct-Dec 2026, paraphrased without names. Each shows what the builder showed, how Anand reacted, and which move he used. Match the move, not the content.
+
+| Builder showed | Anand's reaction | Move |
+| --- | --- | --- |
+| Real-time speech translation plus voice cloning. Samples: a Bollywood actor's Hindi clip in a scientist's voice. The builder asked about adding a text-to-speech cloning tool. | "This is delightful." Sync the timings. Now I want the scientist's talk in the actor's voice, in Hindi. Beyond that it's clip selection, so don't build more. People will ask "can we do this?" and that becomes a showcase. Skip text-to-speech: "we've seen enough demos of that." Pitch real-time dubbing to broadcasters. | Make it vivid; Ship it; Skip conventional; Find where it's necessary |
+| A gesture-or-mouse video studio (freeze, erase, clone objects). The builder doubted it: "the mouse is easier and more precise." Also a colour "invisibility cloak" | Clearly powerful, so show it. When is live editing important? Broadcasts (sports, news, weather) and performances, so pitch TikTok or Spotify. Make TikTok gesture editing genuinely practical. A Meet/Zoom version is the least commercial but the most demoable. For the cloak: detect objects, and put an apple on the phone someone holds up. | Find where it's necessary; Make it vivid |
+| An MCP server on a phone through a public tunnel, with 4-5 tools. The builder planned a proxy and OAuth next. | Find uses first, then make it robust. Reduce the new technology: an API, a VPN. Scenarios: phone in a pocket, phone as a monitoring device, exam proctoring, factories, "where's my phone?". An LLM is needed when you don't know what you want. Expose all of ADB, not specific tools. "I'd like to install this on my phone." | Explore first; Ship it |
+| A Hindi voice "patient" for medical students to practise history-taking, with an agent that grades the student afterwards | The use case is clear. Make Spanish and Filipino versions for regional teams. Bring in client-facing colleagues to say where it's useful. Build a meta-prompt so "act like a bank teller" becomes a new agent in seconds during a call. A human decides what gets created. | Find the engine and swap a parameter |
+| A WhatsApp agent that escalates a caller to a human by ringing the owner's phone. Tested up to the ring. | Simplify. Move it server-side because the use is worth it. Find where live voice escalation matters: an agent trading stocks calls before risky trades, or monitoring calls when a server goes down. Scheduled calls aren't enough. It has to be live. | Find where it's necessary; Explore first |
+| Two voice agents (Claude, GPT) told to chat for 20 minutes, to see if they'd invent their own language. They didn't. | Excellent experiment. Give them a reason to do it: (1) a nudge toward efficiency, to see if shorthand or slang emerges; (2) a minute to agree on a protocol, then an eavesdropper joins; (3) a domain-specific language for a topic. | Make it vivid (add stakes); Be ambitious |
+| A posture tracker giving screen distance, head position, blinks and "good posture 86%" | Persist the history so it survives a reload. Turn readings into the advice a physiotherapist would give. A percentage is not a decision. | Results into action |
+| A walking-distance class demo with QR codes, ready for a school and HR showcase | It's adequate for the presentation. Don't change it. | Ship it, then stop |
+| Three party activities: a phone-synchronized music drop, a breath-controlled flute and a collaborative maze | Make enjoyment the goal, not synchronization. Add a press-to-play alternative to breath. Use existing multiplayer mobile games instead of building a maze. | Make it vivid; Fit; Skip conventional |
+| A manga generator that turns a story idea into an approved script, then manga, with anime next | Copying a style means competing in it. Use manga as a stepping stone to new web and mobile-native formats. | Skip conventional |
+| An interactive 2D/3D PCA explainer | Any agent can now generate a generic explainer. Phone motion controlling the slices is the new part, so build around that. | Skip conventional |
+| Game-map 3D reconstruction from video | It could also produce simulation-ready retail and factory models, 3D-printable objects, and regional models from map imagery. Say which work today and which are hypotheses. | Find where it's necessary |
+| Sound effects generated to match video scenes | Test how easily scenes change through sound. Then try it beyond films, e.g. traffic CCTV. | Find where it's necessary |
+| A disassemblable 3D anatomy model | Turn the approach into a reusable skill so others can make the next one. | Results into assets |
+| Meet gesture controls as a browser extension | Make it a bookmarklet. Work laptops can't install extensions. | Fit |
+| Browser "world model" games after tuning | It's a useful signal, not proof-of-concept ready. Stop. Revisit when better models arrive. Use the best model before optimizing cost. | Park by cause; Explore first |
+| A before/after recommendation demo days before a stakeholder review | Pick one compelling sample. Skip the preamble. Show the recommendation and a brief why. Make no more changes. | Ship it, then stop |
+| A release-notes verifier that keeps failing on edge cases | Finish the current approach before switching. Give each repo owner one specific recommended change. | Results into action |
+
+## Counterexamples
+
+- **Verification.** Anand rarely asks for it first. But he checks clinical claims, accuracy claims and model-benchmark claims before they're shown ("innovation ideas should be verifiable").
+- **Infrastructure.** It is justified only by a real user constraint. A cross-platform log-sync CLI was worth building because teams on locked-down laptops needed it.

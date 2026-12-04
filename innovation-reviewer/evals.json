@@ -1,0 +1,97 @@
+{
+  "skill_name": "innovation-reviewer",
+  "protocol": {
+    "input": "The builder's description of the demo, using only what was shown before Anand reacted. Write it in first person, as a builder would type it into Gemini or ChatGPT.",
+    "arms": "Baseline (no skill, or the previous version) vs candidate. Same model, same effort, fresh chat each run.",
+    "held_out": "A case is held out only if neither SKILL.md nor examples.md quotes or paraphrases Anand's reaction to it. Once a case informs the skill, move it to examples.md and use newer meetings for testing.",
+    "score": "For each case, count Anand's key moves the review hits (half credit for near misses). Also note anti-moves: advice that contradicts what Anand did. Credit useful advice Anand missed (see what-i-missed in the transcript front matter) separately.",
+    "outcome_metric": "In live use: did the builder's next action change, and did Anand's call time shift from first reactions to deeper questions?"
+  },
+  "cases": [
+    {
+      "id": "A-voice-dubbing",
+      "source": "2026-12-03 Innovation Team Meeting.md 29:24-34:29",
+      "moves": [
+        "sync the timing",
+        "remix the inputs: the scientist's talk in the actor's voice, in Hindi",
+        "it's clip selection now, so stop building and make a showcase",
+        "skip TTS cloning as conventional",
+        "pitch real-time dubbing to broadcasters"
+      ]
+    },
+    {
+      "id": "B-gesture-video",
+      "source": "2026-12-03 Innovation Team Meeting.md 08:34-19:25",
+      "moves": [
+        "clearly powerful, so show it",
+        "when is live editing important? broadcasts and performances",
+        "name buyers: TikTok, Spotify",
+        "a TikTok gesture editor that's actually practical",
+        "Meet/Zoom version is the least commercial but the most demoable",
+        "object detection: put an apple on the phone"
+      ]
+    },
+    {
+      "id": "C-phone-mcp",
+      "source": "2026-11-27 Innovation Team 2 Meeting.md 12:21-25:13",
+      "moves": [
+        "find uses before robustness: skip proxy and OAuth for now",
+        "reduce new technology: API, VPN",
+        "scenarios: pocket, monitoring device, proctoring, factory, where's my phone",
+        "expose all of ADB, not specific tools",
+        "install it on Anand's phone"
+      ]
+    },
+    {
+      "id": "E-medical-practice-patient",
+      "source": "2026-11-30 Innovation Team Meeting.md 34:56-40:45",
+      "moves": [
+        "use case is clear",
+        "Spanish and Filipino versions",
+        "bring in client-facing colleagues for where it's useful",
+        "meta-prompt to create any persona agent in seconds",
+        "a human decides what gets created"
+      ]
+    },
+    {
+      "id": "F-whatsapp-escalation",
+      "source": "2026-11-26 Innovation Team Meeting.md 05:41-10:34",
+      "moves": [
+        "simplify, and move it server-side",
+        "agent-initiated live escalation: trading, critical thresholds",
+        "business: routine work automated, important cases escalated (e.g. server down)",
+        "scheduled isn't enough; it has to be live"
+      ]
+    },
+    {
+      "id": "G-agent-language",
+      "source": "2026-12-02 Innovation Team Meeting.md 00:47-02:58",
+      "moves": [
+        "excellent experiment",
+        "prompt them toward efficiency (shorthand, slang)",
+        "concealment: a protocol hidden from an eavesdropper after one minute of setup",
+        "domain-specific languages",
+        "the pressure has to come from the prompt"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "date": "2026-12-04",
+      "model": "ChatGPT (personal), Chat mode, High effort; skill pasted inline; one run per arm; scored by Claude, not blind",
+      "round_1_held_out_ABC": {
+        "old": "7-7.5 / 16",
+        "new": "8.5 / 16"
+      },
+      "round_2_held_out_EF": {
+        "old": "4 / 9",
+        "new_v2": "5.5 / 9"
+      },
+      "notes": "Both versions handled the builder's doubt and the 'skip the proxy' call. Old reviews were longer and kept adding testing, consent and audit steps. Old demoted the celebrity voice remix to an 'optional curiosity', the opposite of Anand. New reviews were more like Anand ('Give me a number I can call. I'd like to play the doctor.') but still named sectors more than buyers, and once said to skip the multilingual version Anand asked for. These misses led to moves 1, 2, 4 and 7. Round 3 was a tie: both versions gave the agents an efficiency reason and found GibberLink, and neither proposed Anand's eavesdropper twist. Overall the new version wins on 4 of 6 held-out cases and ties 2, but this is a small, self-scored sample. A blind test by builders comes next.",
+      "round_3_held_out_G": {
+        "old": "2.5-3 / 5",
+        "new_v3": "2.5-3 / 5"
+      }
+    }
+  ]
+}
