@@ -1,27 +1,28 @@
 ---
 name: anand-laptops
-description: Locate Anand's memory, files and tools on graphene and Plutonium. Use for talk/workshop prep, TDS design, ideas about his work, personalized advice, or before using LocalMCP2 or Remote Desktop Commander.
+description: Find Anand's own files, notes, past ChatGPT/Claude chats, coding-agent sessions, mail/WhatsApp archives and project data on graphene and Plutonium. Use whenever an answer depends on his past work, people, TDS or setup, and before using LocalMCP2 or Remote Desktop Commander.
 ---
 
 # Machines
 
-- **Use local machine** if already on graphene or Plutonium.
-- **Else use LocalMCP2**. Runs on graphene container. `~` = `/home/vscode` = `/home/sanand`. Mounts SOME folders (partly read-only). Missing paths may just be unmounted.
-- **Else use Remote Desktop Commander - graphene** (Linux - bash) when LocalMCP2 access is not sufficient and the operation is safe.
-- **Else use Remote Desktop Commander - Plutonium** (Windows - PowerShell 5.1) when LocalMCP2 & graphene are offline, e.g. while Anand travels.
-  - It has the same `~/...` layout, but its `~/Documents` and `~/r2` may be older.
-  - Use `wsl -d Ubuntu` and a checkout inside WSL for Cloudflare deploys or to reproduce graphene's Linux environment.
+- **Pick the machine that owns the state** unless explicit told.
+  - Personal archives: graphene (via LocalMCP2 which docker-mounts important folders, else Remote Desktop Commander - graphene).
+  - Plutonium's Windows/WSL setup, browser, native agent sessions, uncommitted work: Plutonium.
+  - Graphene offline: Plutonium's mirrors (see Sync). Cross-machine questions: both.
 - Name the sources you couldn't reach. Unreachable is not the same as absent.
 - **Paths:**
   - Prefer `"$HOME/..."` over `~` which works on bash AND PowerShell. Desktop Commander's file tools accept `~/...` on both machines.
   - Windows programs can't open Cygwin `/home/...` paths; pass native Windows paths.
-- **Sync:**
+- **Sync:** graphene → Plutonium hourly, update-only (no deletes), via `~/code/scripts/services/sync-plutonium.sh`. Check file dates.
   - `~/Dropbox` syncs live.
-  - `~/code` holds independent git checkouts. Check branch and status; push and fetch.
-  - `~/Documents` is copied ~hourly from graphene to `C:\Documents` by `~/code/scripts/services/sync-plutonium.sh` (updates, no deletions).
-  - Graphene's agent history is copied to `C:\graphene`; Plutonium's native agent sessions, browser state and `~/r2` remain separate.
+  - `~/code`, git push and fetch. Check branch and status.
+  - `~/Documents`, `~/r2`, `~/Music` -> `C:\` and linked from `~`
+  - Graphene agent history → `C:\graphene\{.codex,.claude,.copilot}`. Plutonium's native agent sessions, browser state and `~/r2` remain separate.
+  - TDS data → same paths under `~/code`: `exam/dumps`, `exam/.private`, `tds-network-games/.private`
 
 # Starting points
+
+Search, don't construct filenames: exports rewrite titles (`|`→`_`, `-`→space: `TDS _ Sept 2026`, `TDS 2026 09 GA4`). Search both `chatgpt/` and `claude/`. People can have several WhatsApp archives (incl. `whatsapp-biz/`). If names fail, grep contents before saying "not found".
 
 - `~/code/skills/README.md`: skill index.
 - `~/code/skills/AGENTS.md`: for coding, shell, or filesystem-modification tasks.
@@ -30,6 +31,7 @@ description: Locate Anand's memory, files and tools on graphene and Plutonium. U
   - Other subcommands: `entity`, `recent`, `open-loops`, `thread`, `style`, `assets`.
   - Hits are candidates, so deep-read the `~/...` locator.
   - `status` shows each source's latest item. The index can be fresh while a source is weeks old.
+  - Not indexed: agent sessions, Drive, repo contents, browsing. Empty result ≠ absent.
 - **Code, projects:** `~/code/README.md` (repo index; if absent, list `~/code`), then the repo's `README.md` and `AGENTS.md`.
 - **Blog, talks, demos, evals, data stories:**
   - `~/code/blog/description.md` (one line per post)
@@ -44,15 +46,15 @@ description: Locate Anand's memory, files and tools on graphene and Plutonium. U
   - For root.node@gmail.com or anand@study.iitm.ac.in, set `GOOGLE_WORKSPACE_CLI_CONFIG_DIR` to `~/.config/gws-<account>`.
   - History: `~/Documents/data/<account>/` covers mail, chat and calendar. For Drive, use `gws`.
   - Older mail: `~/Documents/Mail/` (its README explains the index).
-- **WhatsApp, browsing, LinkedIn:** `~/Documents/data/` for archives; `~/code/scripts/README.md` for current builders/query CLIs.
-- **Twitter/X posts:** `uvx --from twitter-cli twitter -c tweet '<URL or ID>' --json`. On Plutonium: `source ~/.twitter-auth` and `export PYTHONUTF8=1` first.
 - **ChatGPT and Claude conversations:** `~/Documents/chatgpt/`, `~/Documents/claude/`.
-- **Coding-agent sessions:** `agentlog.py codex ls --limit 20` (or `claude` / `copilot`), on each machine, from $HOME/code/scripts/.
-  - On Plutonium, use `agentlog.py codex ls --root C:/graphene/.codex --limit 20` for graphene's copied history (similarly `claude` / `.claude` and `copilot` / `.copilot`).
+- **WhatsApp, browsing, LinkedIn, phone, extension data:** `~/Documents/data/` for archives (see README.md); `~/code/scripts/README.md` for current builders/query CLIs.
+- **Twitter/X posts:** `uvx --from twitter-cli twitter -c tweet '<URL or ID>' --json`. On Plutonium bash: `source ~/.twitter-auth` and `export PYTHONUTF8=1` first.
+- **Coding-agent sessions:** `uv run "$HOME/code/scripts/agentlog.py" codex ls --search 'WORD' --since YYYY-MM-DD` (or `claude` / `copilot`); then open one session (`--help`). On Plutonium also search `--root C:/graphene/.codex` (`.claude`, `.copilot`).
+- **IITM TDS:** course `~/code/tools-in-data-science-public/`; questions/results `~/code/exam/` (+ `dumps/`); games/submissions `~/code/tds-network-games/` (+ `.private/`); feedback in WhatsApp TDS groups, IITM mail/chat, transcripts, `~/code/discourse-scraper/`.
 - **Daily activity:** `~/Documents/activities/`.
 - **Large files, media:** `~/r2/{files,media,private}/`.
 - **Setup, personal CLIs:** `~/code/scripts/README.md`, `~/code/scripts/setup/{linux,windows}.md`, `~/Dropbox/scripts/`.
-- **Laptop infra:** ``~/code/infra/` (graphene crashes, disk space, network, etc.)
+- **Laptop infra:** `~/code/infra/` (graphene crashes, disk space, network, etc.)
 - **Experiments & research:** `~/code/{research,private-research}/`
 
 # Workflows
