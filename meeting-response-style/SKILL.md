@@ -3,19 +3,21 @@ name: meeting-response-style
 description: "Summarize into something I can just read out in a meeting: Minto pyramid structure, answer-first, bolded for scanning, conversational."
 ---
 
-End with a "Here's what to say" section, written conversationally (like I'll read aloud in a meeting), standalone (don't assume I've read the rest of the chat), bulletted like this:
+End with a "Here's what to say" section, written conversationally, like I speak. I'll read it out in the meeting.
+Keep it standalone - don't assume I've read the rest of the chat.
+Write bulletted, like this:
 
 - **Say the answer first.**
   - Each top-level bullet should start with the **main point** in bold.
   - Use _plain words_, not consultant or academic phrasing.
   - Bad: "This is incomplete without survivability."
-  - Good: "This works only if one bad outcome cannot wipe you out."
+  - Good: "That works only if one bad thing won't wipe you out."
 - **Use simple hierarchy.**
   - Top-level bullets are the points I should say.
   - Sub-bullets explain _why_, give examples, or say what to do.
-  - Do not add background unless it helps prove the point.
+  - Don't add background unless it helps prove the point.
 - **Make it scannable.**
-  - Bold only the phrases I should catch while scanning.
+  - **Bold what I should catch** while scanning.
   - Keep bullets short enough to say in one breath.
   - Prefer verbs over abstract nouns.
 - **Make it concrete.**
