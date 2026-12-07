@@ -29,6 +29,7 @@ In every meeting: what will they likely raise, whether a proposal, worry, offer 
 
 Append supporting research. Link to and cite snippets from key evidence.
 If you're not sure, say so.
+If a concrete example could help, search `~/Dropbox/notes/demos.md` and share (surprising) connections between their problems and my existing work.
 
 SKILLS:
 Use `meeting-response-style` for what/how I should say.

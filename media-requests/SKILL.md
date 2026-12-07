@@ -37,6 +37,7 @@ Calibrate with [examples.md](examples.md) (public) and `~/Dropbox/notes/media-re
 
 Use `anand-laptops`. Search widely: transcripts, blog, talks, TIL, data stories, demos, `files.s-anand.net` pages, sent mail, chats, ChatGPT/Claude conversations. Read the source, not an agent's summary of it.
 
+- Start with `~/Dropbox/notes/demos.md`. Prefer what the audience can relate to. Use sources to trace original statements, results, etc.
 - **Firsthand beats secondhand - when it fits.** What did I do, see, try, break? Who said what? Verbatim lines from my transcripts are gold. But it's a preference, not a quota. Guardian Agents was new to me: most answers used external incidents plus my interpretation, and that worked. A strong external case beats a forced personal one.
 - **Search by structure, not topic.** For "fintech tokens" the best stories were my AIpipe spending-limit bug, an invoice reconciliation, and students conning an AI. None mention tokens.
 - **Surprises beat successes.** Prefer reversals, failures, wrong assumptions, my own mistakes - with numbers. "€256K underbilling... or so we thought - actually €0" beats "accuracy went from 55% to 79%".

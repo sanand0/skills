@@ -34,6 +34,7 @@ Search, don't construct filenames: exports rewrite titles (`|`→`_`, `-`→spac
   - Not indexed: agent sessions, Drive, repo contents, browsing. Empty result ≠ absent.
 - **Code, projects:** `~/code/README.md` (repo index; if absent, list `~/code`), then the repo's `README.md` and `AGENTS.md`.
 - **Blog, talks, demos, evals, data stories:**
+  - `~/Dropbox/notes/demos.md`: curated examples of my demos, experiments, stories.
   - `~/code/blog/description.md` (one line per post)
   - `~/code/talks/README.md`
   - `~/code/llmdemos/config.json`
