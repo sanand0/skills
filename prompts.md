@@ -1,5 +1,19 @@
 # Prompts
 
+## Claude.ai setup, 09 Dec 2026
+
+<!--
+cd ~/code/skills
+claude --model opus --effort medium
+-->
+
+See https://claude.ai/plugins/id/plugin_01XJ9XE47XVMzo5hSwbGF2sN/contents which is open on my browser (CDP localhost:9222, use devtools skill, prefer background operations than bringing into focus).
+It seems an older version. It doesn't have the media-requests skill, for example.
+Why is that? How can we ensure that it is synced with GitHub?
+
+<!-- #ANS Claude GitHub App at https://github.com/settings/installations needed permissions to sync. -->
+<!-- claude --resume e60e5760-5907-4537-b763-35c9d069ad1b -->
+
 ## Codex skills setup, 25 Nov 2026
 
 <!--
