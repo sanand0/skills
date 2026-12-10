@@ -56,6 +56,7 @@ Search, don't construct filenames: exports rewrite titles (`|`→`_`, `-`→spac
 - **Large files, media:** `~/r2/{files,media,private}/`.
 - **Setup, personal CLIs:** `~/code/scripts/README.md`, `~/code/scripts/setup/{linux,windows}.md`, `~/Dropbox/scripts/`.
 - **Laptop infra:** `~/code/infra/` (graphene crashes, disk space, network, etc.)
+- **LLM API calls and experiments:** `~/code/skills/llm/SKILL.md`: model discovery, API keys and graphene's CLIProxyAPI gateway.
 - **Experiments & research:** `~/code/{research,private-research}/`
 
 # Workflows
