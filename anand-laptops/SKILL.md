@@ -41,7 +41,12 @@ Search, don't construct filenames: exports rewrite titles (`|`→`_`, `-`→spac
   - `~/code/datastories/config.json`
   - `~/code/llmevals/README.md`
   - `~/code/til/README.md`
-- **Notes, people, meetings, tasks:** `~/Dropbox/notes/`, especially `about/<person>.md`, `transcripts/` (date-named), `weekly-tasks.md` and `daily-*.md`.
+- **Notes, people, meetings, tasks:** `~/Dropbox/notes/`, especially recently updated files:
+  `@todo.md`
+  `about/<person>.md`
+  `transcripts/` (date-named)
+  `weekly-tasks.md`
+  `daily-*.md`
 - **Mail, chat, calendar, Drive:**
   - Live: `gws`. The default account is s.anand@straive.com (`~/.config/gws`).
   - For root.node@gmail.com or anand@study.iitm.ac.in, set `GOOGLE_WORKSPACE_CLI_CONFIG_DIR` to `~/.config/gws-<account>`.

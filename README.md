@@ -24,7 +24,7 @@ Choose skills by their descriptions; read `./{name}/SKILL.md` when relevant.
 - interactions: Use to create tooltips, popups, interactions, and animations as informative and engaging aids.
 - interactive-storytelling: Use interactivity purposefully in data visualizations and narrative content. Trigger for scrollytelling, explorable explanations, simulations, guess-then-reveal patterns, or any data story where user action shapes understanding. NOT for dashboard drill-downs or generic UI interactivity.
 - interface-cheat-sheet: A list of tips, improvements and best practices that quickly make your interfaces better.
-- llm: For niche models (e.g. OpenRouter) and API keys
+- llm: Use when making LLM API calls, running model experiments, selecting models or finding API keys. Covers llm CLI, OpenRouter and graphene's local CLIProxyAPI gateway.
 - media-requests: Answer Marketing / PR requests (Palash, Sudeshna, ...) for journalist Q&A, commentary, bylined articles, podcasts, journalist or analyst meetings, and content reviews. Use when someone asks me to answer a publication's questions, write an article, or meet a journalist/analyst.
 - meeting-prep: Prepare me for a meeting, interview or day's calendar. Use when I ask what to learn, ask, show or say in a meeting, when I share live captions, or when I ask how a meeting compared with the prep.
 - meeting-response-style: Summarize into something I can just read out in a meeting: Minto pyramid structure, answer-first, bolded for scanning, conversational.
