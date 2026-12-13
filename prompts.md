@@ -1,5 +1,18 @@
 # Prompts
 
+## Update multiple skills
+
+<!-- Review Skills: https://chatgpt.com/c/6b1e166c-c390-83ec-ac87-6b1629daf35d (Sun 13 Dec 2026, 11:52 AM SGT) -->
+
+Here are a couple of things I picked up from Sam Altman at [Stanford CS153 Frotier Systems - Scale, AGI, and the Future of Everything](https://www.youtube.com/watch?v=F_7M4Hc-usM)
+
+Factor in the emergent properties at scale into the possibility scan skill. Scaling invariably leads to new emergent properties.
+Factor in what depreciates. For example, there may be no point In building something that works when there is no Wi-Fi, when Wi-Fi is becoming more and more ubiquitous.
+
+Is either worth weaving into my skills in ~/code/skills/? How often would these have mattered? What impact might it have had - what might have changed? Give me examples. Based on these, and your guess on the future changes, should either be weaved in? If not, why not? If yes, how best?
+
+Feel free to use @Remote Desktop Commander / @LocalMCP2 and all relevant skills, context, external research, etc. as required.
+
 ## Claude.ai setup, 09 Dec 2026
 
 <!--
