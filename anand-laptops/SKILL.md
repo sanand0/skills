@@ -16,6 +16,7 @@ description: Find Anand's own files, notes, past ChatGPT/Claude chats, coding-ag
 - **Sync:** graphene → Plutonium hourly, update-only (no deletes), via `~/code/scripts/services/sync-plutonium.sh`. Check file dates.
   - `~/Dropbox` syncs live.
   - `~/code`, git push and fetch. Check branch and status.
+  - `~/Documents/straive`: one drivegit repo; `drivegit status/add/commit/sync` from anywhere; respect .gitignore and publish only approved results.
   - `~/Documents`, `~/r2`, `~/Music` -> `C:\` and linked from `~`
   - Graphene agent history → `C:\graphene\{.codex,.claude,.copilot}`. Plutonium's native agent sessions, browser state and `~/r2` remain separate.
   - TDS data → same paths under `~/code`: `exam/dumps`, `exam/.private`, `tds-network-games/.private`
