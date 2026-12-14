@@ -29,7 +29,7 @@ Search, don't construct filenames: exports rewrite titles (`|`→`_`, `-`→spac
 - `~/code/skills/AGENTS.md`: for coding, shell, or filesystem-modification tasks.
 - **Personal context:** `~/Documents/data/memory/MEMORY.md`. Start with the current request and conversation. If they supply what you need, answer directly. For a missing past choice or preference, read the memory header and search by subject or tag. For a specific thread, time period, or current state, verify in the original thread or source. Use approved notes with the right scope and date. Check mirror freshness on Plutonium and leave `review.md` for the weekly review.
 - **Unclear or cross-source:** `uv run "$HOME/code/scripts/context.py" search '…'`, if `~/Documents/data/context/context.sqlite` exists.
-  - Other subcommands: `entity`, `recent`, `open-loops`, `thread`, `style`, `assets`.
+  - Other subcommands: `entity`, `recent`, `open-loops`, `thread`, `style`, `assets`. Use `status` to discover sources and `--source` to narrow searches.
   - Hits are candidates, so deep-read the `~/...` locator.
   - `status` shows each source's latest item. The index can be fresh while a source is weeks old.
   - Not indexed: agent sessions, Drive, repo contents, browsing. Empty result ≠ absent.
@@ -53,6 +53,7 @@ Search, don't construct filenames: exports rewrite titles (`|`→`_`, `-`→spac
   - For root.node@gmail.com or anand@study.iitm.ac.in, set `GOOGLE_WORKSPACE_CLI_CONFIG_DIR` to `~/.config/gws-<account>`.
   - History: `~/Documents/data/<account>/` covers mail, chat and calendar. For Drive, use `gws`.
   - Older mail: `~/Documents/Mail/` (its README explains the index).
+- **Personal and financial details:** `~/Dropbox/Anand/`
 - **ChatGPT and Claude conversations:** `~/Documents/chatgpt/`, `~/Documents/claude/`.
 - **WhatsApp, browsing, LinkedIn, phone, extension data:** `~/Documents/data/` for archives (see README.md); `~/code/scripts/README.md` for current builders/query CLIs.
 - **Twitter/X posts:** `uvx --from twitter-cli twitter -c tweet '<URL or ID>' --json`. On Plutonium bash: `source ~/.twitter-auth` and `export PYTHONUTF8=1` first.
