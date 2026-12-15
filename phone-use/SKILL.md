@@ -14,11 +14,9 @@ description: Access and use Anand's Android phone from Graphene or Plutonium via
 
 # Capabilities and alerts
 
-- Termux:API permissions granted: camera, mic, notification read/send, location, call, SMS and call log. Individual APIs may time out; clipboard may require foreground. Verify availability; only collect sensitive data or communicate when relevant and authorized.
-- Verified: vibration, toast, notification, light/proximity/motion/orientation sensors, battery status, TTS, generated tones and microphone loopback.
-- All three alerts were audible: gentle two-note chime at media 5/15, spoken "Anand, please check your phone" at 9/15, urgent alternating tones at 12/15. Use the least intrusive sufficient alert; at most 3 distinct, labeled and spaced trials.
-- Check `termux-audio-info` for headphone/Bluetooth routing. Use `termux-tts-speak -s MUSIC` (can block) or temporary ffmpeg WAV + `termux-media-player`. Snapshot actual volume with `termux-volume`, restore it and clean up temporary media/recordings/processes even on failure. Bound API calls; success does not prove audibility.
-- Prefer reversible actions and ephemeral scripts. No permanent wake lock or polling daemon by default. Keep recordings on-device unless needed. For battery cost, distinguish measurement from estimates; express in equivalent minutes of active phone use.
+- Termux:API: camera, mic, location, calls/SMS/call log and notification permissions granted. Vibration, notifications, sensors, battery, TTS and audio playback/recording verified. Some APIs time out; clipboard may need foreground.
+- Audible alerts (media volume): two-note chime 5/15, spoken message 9/15, urgent alternating tones 12/15. Prefer the quietest sufficient alert; max 3 spaced, labeled trials.
+- Check audio routing (`termux-audio-info`); use `termux-tts-speak -s MUSIC` or ffmpeg + `termux-media-player`. Bound calls, restore volume, clean up temporary files/processes. Prefer reversible actions; no permanent wake lock or polling.
 
 # Reuse existing workflows
 
