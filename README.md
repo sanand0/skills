@@ -31,6 +31,7 @@ Choose skills by their descriptions; read `./{name}/SKILL.md` when relevant.
 - memorable-explanations: Use to intuitively, memorably explain abstract, complex, unfamiliar concepts. NOT for code generation, data retrieval, or when user just needs execution.
 - mental-models: Apply relevant mental models for strategy, forecasts, recommendations, or advice. Skip for execution, lookups, and mechanical edits.
 - pdf: How to read, manipulate, and generate PDFs using CLI tools and Python libraries.
+- phone-use: Access and use Anand's Android phone from Graphene or Plutonium via Termux SSH or USB ADB. Use for phone automation, alerts, sensors, app interaction, phone data sync, and connectivity or battery troubleshooting.
 - possibility-scan: Use when the chosen goal, audience, scale, or approach may hide better opportunities; when new capabilities or setup changes could unlock disproportionate value; or when surprising outcomes merit reframing. Skip routine execution.
 - post-mortem: Run when the task reveals a costly, recurring, or likely-generalizable failure, inefficiency, or misalignment. Skip one-offs and complexity alone.
 - reframe-question: The user's question may be a DRAFT of their real need. For substantive requests, check if a better question changes what's solved and serves them better. If so, reframe, explain why (in 1 line), THEN answer. Most questions need no reframe; skip precise, mechanical, tightly specified, or already-sharp requests and simply answer.
