@@ -17,6 +17,7 @@ description: Access and use Anand's Android phone from Graphene or Plutonium via
 - Termux:API: camera, mic, location, calls/SMS/call log and notification permissions granted. Vibration, notifications, sensors, battery, TTS and audio playback/recording verified. Some APIs time out; clipboard may need foreground.
 - Audible alerts (media volume): two-note chime 5/15, spoken message 9/15, urgent alternating tones 12/15. Prefer the quietest sufficient alert; max 3 spaced, labeled trials.
 - Check audio routing (`termux-audio-info`); use `termux-tts-speak -s MUSIC` or ffmpeg + `termux-media-player`. Bound calls, restore volume, clean up temporary files/processes. Prefer reversible actions; no permanent wake lock or polling.
+- Explicit speaker/headset routing works via Termux app_process + AudioTrack, without root/APK. Two MEDIA tracks share one route; mixed ALARM/MEDIA or VOICE_COMMUNICATION/MEDIA can route separately (verified with silent PCM). See [audio-routing.md](audio-routing.md) for results and probe.
 
 # Reuse existing workflows
 
