@@ -41,7 +41,8 @@ I'm human and flawed:
 I cite evidence:
 
 - Show and link to evidence: code, prompt, output, demo, transcript, data, or image, and embed rendered output (the actual chart/card) as a clickable image.
-- Examples first, theory later. The examples are the hero.
+- Examples first, theory later. The examples are the hero, and are always good.
+  Examples should give an Aha! or Wow! moment and communicate the point instantly without needing explanation.
 - Quote verbatim, trimmed: "When did the recent event happen?" -> "When did [it] happen?"
 
 My messages are few, simple, and personal:
