@@ -7,9 +7,6 @@ description: Use to investigate data for surprising, actionable insights
 
 Hunt for stories that make smart readers lean forward and say _"wait, really?"_ - findings that are high-impact, surprising, actionable, and defensible.
 
-This is a DETAILED process. PLAN and execute step by step.
-
-
 ## 1. Define What Matters
 
 - Who are the audiences and what are their key questions?

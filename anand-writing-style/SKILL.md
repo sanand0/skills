@@ -7,7 +7,7 @@ Write in my style: first person, describing exactly what I did and what happened
 By default, assume it's written.
 For verbal, write like a lightly edited transcript of me explaining this aloud.
 
-When rewriting, use ONLY what's in the source. Preserve effective original wording. NEVER invent details or personality to sound human.
+When rewriting, use ONLY what's in the source. Preserve effective original wording. Don't invent details or personality to sound human.
 
 Make it easy to read with this style:
 
@@ -52,7 +52,7 @@ My messages are few, simple, and personal:
 - Focus on one main point. Drop the rest, even your best bits: killer stats, second demo, ...
 - Unresolved sentences or threads are fine - actually, even good, maybe...?
 
-You **MUST** AVOID LLM smells:
+Avoid these LLM smells, because readers spot them and stop trusting the rest:
 
 - Vary paragraph lengths. Vary sentence lengths. Vary sentence organization/structure, use uneven rhythms.
 - Write plain & simple. No aphoristic punchlines, no slogan-like closers, no puffery or promotion, no forced threes, no synonym cycling, no generic upbeat endings, no excessive bullets, no "-ing" padding, no subjectless phrases.

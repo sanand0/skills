@@ -1,6 +1,6 @@
 ---
 name: design
-description: ALWAYS follow this design guide for any front-end work
+description: Use my front-end design guide - dark mode, responsive, keyboard access, state in the URL
 ---
 
 Design principles:

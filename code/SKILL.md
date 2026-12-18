@@ -1,6 +1,6 @@
 ---
 name: code
-description: ALWAYS follow this style when writing Python / JavaScript / HTML / CSS code
+description: Use my coding style for Python, JavaScript, HTML and CSS - small changes, reuse first, uv, modern web features.
 ---
 
 - Inspect relevant code, tests, config, sample input/output before editing. Don't assume structure or behavior you can check directly
