@@ -8,12 +8,12 @@ Choose skills by their descriptions; read `./{name}/SKILL.md` when relevant.
 - anand-writing-style: To write in Anand's style for blog posts, emails, talk summaries, interview questions, conversations, ...
 - blind-spot: Use when value may hide in what's NOT said, asked, measured, tested, shown, or decided - or in what a filter removed: strategy, advisory/sales calls, reviews, data analysis, design, demos, AI outputs, decisions, picks from many (bids, hires, variants), transcript post-mortems. Skip for lookups, mechanical edits, tightly scoped execution.
 - calendar: Manage my calendar and scheduled TODOs. Use for meeting invites, travel itineraries, calendar sync, and follow-up actions. Use meeting-prep for meeting preparation.
-- code: ALWAYS follow this style when writing Python / JavaScript / HTML / CSS code
+- code: Use my coding style for Python, JavaScript, HTML and CSS - small changes, reuse first, uv, modern web features.
 - data-analysis: Use to investigate data for surprising, actionable insights
 - data-story: Write data findings as a compelling narrative story, Malcolm Gladwell prose, NYT graphics-team visuals, engaging & memorable even for a non-technical audience.
 - data-viz: To select, design, annotate, and verify a data visualization (chart, map, or table).
 - decision-compression: Automatically compress broad answers into the decision, recommendation, rationale, tradeoff, and next action. Use for recommendations, prioritization, research synthesis, strategy, planning, reviews, rankings, and large-context requests.
-- design: ALWAYS follow this design guide for any front-end work
+- design: Use my front-end design guide - dark mode, responsive, keyboard access, state in the URL
 - devtools: Use CDP at localhost:9222 to test/debug websites, automate browser tasks, and inspect/replay browser APIs
 - evidence-provenance: Automatically improve trust, auditability, and reuse by separating facts, assumptions, inferences, sources, confidence, and verification. Use for research, client claims, data analysis, AI outputs, technical recommendations, public writing, and anything that may be reused or shown to others.
 - expert-lens: Use when domain expertise will significantly change the criteria, recommendations, risks. Skip for routine analysis, mechanical work, etc.
