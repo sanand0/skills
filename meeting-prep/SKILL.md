@@ -11,6 +11,7 @@ Leave room for them to take the conversation somewhere more interesting.
 
 ## Why are we meeting?
 
+- **Recurring 1:1?** Check `~/code/notes/meeting-prep/` for a playbook on this person (`NAME.md`). Then run `uv run ~/code/scripts/meetprep.py pack --who NAME`: it prints that playbook plus past meetings, open loops and recent messages.
 - **Who reached out, and why?** Read our exchanges. Who's coming? What should I know about them? Open what they sent. Which slide, row, or claim should I react to, and what's your take? What should we discuss?
 - **What's changed?** Search emails, chat, transcripts by person, company, topic - including mentions in other people's calls. What happened since we last spoke? Did the meeting happen? Did someone already decide? Start with the latest - old might be stale.
 - **What do we know about them?** Research them, what they've recently done, from `~/Dropbox/notes/about/`, past interactions, online search, etc. Pair transcripts with preps in `~/Documents/{chatgpt,claude}/`. What did I say I used or skipped, and why? Infer what each of us wants. Flag guesses that would change the advice.
