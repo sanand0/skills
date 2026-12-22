@@ -1,14 +1,17 @@
 ---
 name: anand-laptops
-description: Find Anand's own files, notes, past ChatGPT/Claude chats, coding-agent sessions, mail/WhatsApp archives and project data on graphene and Plutonium. Use whenever an answer depends on his past work, people, TDS or setup, and before using LocalMCP2 or Remote Desktop Commander.
+description: Find Anand's own files, notes, past ChatGPT/Claude chats, coding-agent sessions, mail/WhatsApp archives and project data on graphene and Plutonium. Use whenever an answer depends on his past work, people, TDS or setup, and before using LocalMCP2, Plutonium or Remote Desktop Commander.
 ---
 
 # Machines
 
 - **Pick the machine that owns the state** unless explicit told.
-  - Personal archives: graphene (via LocalMCP2 which docker-mounts important folders, else Remote Desktop Commander - graphene).
+  - Personal archives: graphene.
   - Plutonium's Windows/WSL setup, browser, native agent sessions, uncommitted work: Plutonium.
   - Graphene offline: Plutonium's mirrors (see Sync). Cross-machine questions: both.
+- **Connect via** the first that works: @LocalMCP2 > @Plutonium > @Remote Desktop Commander (graphene > Plutonium).
+  - @LocalMCP2: graphene, in Docker with only important folders mounted, some read-only.
+  - @Plutonium: Windows, in Git Bash, as administrator with full access. It reads graphene's mirrors, but edits there to `~/Documents`, `~/r2` or `~/Music` never reach graphene.
 - Name the sources you couldn't reach. Unreachable is not the same as absent.
 - **Paths:**
   - Prefer `"$HOME/..."` over `~` which works on bash AND PowerShell. Desktop Commander's file tools accept `~/...` on both machines.
