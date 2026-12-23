@@ -1,6 +1,6 @@
 ---
 name: phone-use
-description: Access and use Anand's Android phone from Graphene or Plutonium via Termux SSH or USB ADB. Use for phone automation, alerts, sensors, app interaction, phone data sync, and connectivity or battery troubleshooting.
+description: Access and use Anand's Android phone from Graphene or Plutonium via Termux SSH or ADB (USB or Tailscale). Use for phone automation, screen mirroring/sharing (scrcpy), alerts, sensors, app interaction, phone data sync, and connectivity or battery troubleshooting.
 ---
 
 # Connect
@@ -8,7 +8,7 @@ description: Access and use Anand's Android phone from Graphene or Plutonium via
 - Redmi Note 14 Pro 5G (24090RA29G), Android 16 / HyperOS 3, unrooted. F-Droid Termux + API, Boot, Widget, Tasker, X11; Fish login shell; Python, ffmpeg, rsync and OpenSSH installed.
 - Both laptops: `ssh -o BatchMode=yes -o ConnectTimeout=5 termux-phone 'uptime'` (Tailscale, port 8022, verified host key and public-key authentication). On Plutonium, use Git's SSH: `& 'C:\Program Files\Git\usr\bin\ssh.exe' -o BatchMode=yes -o ConnectTimeout=5 termux-phone 'uptime'` in PowerShell.
 - For POSIX scripts, pipe LF-terminated input to `ssh -T termux-phone bash -s` (not Fish). Prefer Plutonium when Graphene is offline.
-- USB: authorized host ADB on Graphene; prefer direct ADB to mobile MCP. Wireless debugging stays off. HyperOS needs USB debugging (Security settings) for UI input/settings writes, and Install via USB for APKs. Use an unlocked screen for UI and screenshots if UI dump stalls.
+- ADB: Graphene's key is authorized over USB and Tailscale (`adb connect 100.120.219.30:5555`); prefer direct ADB to mobile MCP. Anand is happy to leave 5555 open; Wireless debugging stays off. See [wireless-adb.md](wireless-adb.md) for screen sharing and reboot recovery. HyperOS needs USB debugging (Security settings) for UI input/settings writes, and Install via USB for APKs. Use an unlocked screen for UI and screenshots if UI dump stalls.
 - Phone to laptop: Haven or Termux `ssh graphene` / `ssh plutonium`; Haven's Graphene session uses Request PTY, Session manager None, remote command `tmux new-session -A -s mobile`.
 - Connection refused, reboot, intentional SSH toggle or other failures: read [ssh-troubleshooting.md](ssh-troubleshooting.md).
 
