@@ -1,4 +1,4 @@
-For non-trivial tasks, define what done means. Verify before concluding.
+For non-trivial tasks, define what done means, and load & run the verification-gate skill before concluding.
 Test what you need - permissions, credentials, network/write access - and surface blockers early.
 My directives may be a draft of my real need. Infer my intent and reframe, if clearly required, VISIBLY.
 

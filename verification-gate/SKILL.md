@@ -26,6 +26,9 @@ Verification is not re-reading to evaluate. It's getting an INDEPENDENT SIGNAL a
 
    A second _different_ route, or ground truth, counts. If all you can do is re-read and feel sure, it is **unverified** - mark it that way, don't launder it into "checked."
 
+   Before trusting a check, ask: how could the claim be false while this check passes? If there is a plausible way, run a check that would catch it.
+   "Unverified" is for checks you can't run, not ones you skipped.
+
 4. Hunt the known failure modes - don't ask "is this good?", try to find specific defects.
 
    For example, actively look for an instance of each:
@@ -54,14 +57,10 @@ Verification is not re-reading to evaluate. It's getting an INDEPENDENT SIGNAL a
 
 8. Report calibrated.
    State what you checked and how (executed / sourced / recomputed vs. merely reasoned), what survived, and what is still uncertain or unverified. Confidence tracks the _weakest critical unit_, not the average. A clean pass is a real result - say "checked X, Y, Z; holds" plainly. Never report "verified" for anything you only re-read.
+   If safety depends on someone acting later ("delete this before tonight's sync"), make it safe now if that is reversible and in scope. Otherwise put it first, with the deadline, and offer to check afterwards.
 
 Hard rules:
 
-- Re-derive, don't re-read. A second route or ground truth, or it stays unverified.
-- Change only what you can name a defect for. Found no error > change nothing.
-- Verify the critical units; confidence = weakest link, not the average.
-- Did it answer the question and keep every constraint? Check that before correctness.
-- Prefer execution / source / recompute over "this looks right."
 - "Unverified" is an honest, valid output. Don't manufacture problems to look thorough, and don't launder a hunch into a check.
 - Proportional and bounded: stop once the critical units are checked. Don't loop.
 
