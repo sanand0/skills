@@ -30,7 +30,8 @@ In every meeting: what will they likely raise, whether a proposal, worry, offer 
 
 Append supporting research. Link to and cite snippets from key evidence.
 If you're not sure, say so.
-If a concrete example could help, search `~/Dropbox/notes/demos.md` and share (surprising) connections between their problems and my existing work.
+If a concrete example could help, start with `~/Dropbox/notes/demos.md` (what I've shown). Share (surprising) connections between their problems and my existing work.
+Then check `~/r2/private/innovation-team/llms.txt` and `~/code/aibuilders/notes/` for something newer. Add at most one demo I haven't shown. Mark it NEW, with its link, its limits and who can walk me through it.
 Check `~/Dropbox/notes/@todo.md` for matching #PREP entries.
 
 SKILLS:

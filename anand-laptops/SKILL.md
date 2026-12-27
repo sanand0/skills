@@ -26,7 +26,7 @@ description: Find Anand's own files, notes, past ChatGPT/Claude chats, coding-ag
 
 # Starting points
 
-Search, don't construct filenames: exports rewrite titles (`|`→`_`, `-`→space: `TDS _ Sept 2026`, `TDS 2026 09 GA4`). Search both `chatgpt/` and `claude/`. People can have several WhatsApp archives (incl. `whatsapp-biz/`). If names fail, grep contents before saying "not found".
+Search, don't construct filenames: exports rewrite titles (`|`→`_`, `-`→space: `TDS _ Sept 2026`, `TDS 2026 09 GA4`). Search `chatgpt/`, `claude/` and `gemini/`. People can have several WhatsApp archives (incl. `whatsapp-biz/`). If names fail, grep contents before saying "not found".
 
 - `~/code/skills/README.md`: skill index.
 - `~/code/skills/AGENTS.md`: for coding, shell, or filesystem-modification tasks.
@@ -35,13 +35,16 @@ Search, don't construct filenames: exports rewrite titles (`|`→`_`, `-`→spac
   - Other subcommands: `entity`, `recent`, `open-loops`, `thread`, `style`, `assets`. Use `status` to discover sources and `--source` to narrow searches.
   - Hits are candidates, so deep-read the `~/...` locator.
   - `status` shows each source's latest item. The index can be fresh while a source is weeks old.
-  - Not indexed: agent sessions, Drive, repo contents, browsing. Empty result ≠ absent.
+  - Not indexed: agent replies (only my prompts are, as `weekly`), Drive, most repo contents, browsing. Empty result ≠ absent.
 - **Code, projects:** `~/code/README.md` (repo index; if absent, list `~/code`), then the repo's `README.md` and `AGENTS.md`.
 - **Blog, talks, demos, evals, data stories:**
   - `~/Dropbox/notes/demos.md`: curated examples of my demos, experiments, stories.
   - `~/code/blog/description.md` (one line per post)
   - `~/code/talks/README.md`
-  - `~/code/llmdemos/config.json`
+  - `~/code/innovation-team/` (private): what the Innovation Team built and said since Oct 2026. Skim `~/r2/private/innovation-team/llms.txt`, then open `demos/<name>.md` (link, status, limits, who built it) or `meetings/*.yaml`.
+  - `~/code/aibuilders/notes/` (private): ideas from the AI Builders calls, with speaker and video time.
+  - Straive Solutions catalogue: needs a login, no local copy. See "Source catalogue" in `~/Dropbox/notes/demos.md`.
+  - `~/code/llmdemos/config.json`: older public demos, up to Nov 2026.
   - `~/code/datastories/config.json`
   - `~/code/llmevals/README.md`
   - `~/code/til/README.md`
@@ -57,12 +60,13 @@ Search, don't construct filenames: exports rewrite titles (`|`→`_`, `-`→spac
   - History: `~/Documents/data/<account>/` covers mail, chat and calendar. For Drive, use `gws`.
   - Older mail: `~/Documents/Mail/` (its README explains the index).
 - **Personal and financial details:** `~/Dropbox/Anand/`
-- **ChatGPT and Claude conversations:** `~/Documents/chatgpt/`, `~/Documents/claude/`.
+- **ChatGPT, Claude and Gemini conversations:** `~/Documents/chatgpt/`, `~/Documents/claude/`, `~/Documents/gemini/`.
 - **WhatsApp, browsing, LinkedIn, phone, extension data:** `~/Documents/data/` for archives (see README.md); `~/code/scripts/README.md` for current builders/query CLIs.
 - **Twitter/X posts:** `uvx --from twitter-cli twitter -c tweet '<URL or ID>' --json`. On Plutonium bash: `source ~/.twitter-auth` and `export PYTHONUTF8=1` first.
 - **Coding-agent sessions:** `uv run "$HOME/code/scripts/agentlog.py" codex ls --search 'WORD' --since YYYY-MM-DD` (or `claude` / `copilot`); then open one session (`--help`). On Plutonium also search `--root C:/graphene/.codex` (`.claude`, `.copilot`).
 - **IITM TDS:** course `~/code/tools-in-data-science-public/`; questions/results `~/code/exam/` (+ `dumps/`); games/submissions `~/code/tds-network-games/` (+ `.private/`); feedback in WhatsApp TDS groups, IITM mail/chat, transcripts, `~/code/discourse-scraper/`.
 - **Daily activity:** `~/Documents/activities/`.
+- **One week at a glance:** `~/Documents/data/weekly/<Sunday>/`. `ledger.jsonl` has calls, mail and chats; `artifacts.jsonl` has commits, agent prompts and TILs.
 - **Large files, media:** `~/r2/{files,media,private}/`.
 - **Setup, personal CLIs:** `~/code/scripts/README.md`, `~/code/scripts/setup/{linux,windows}.md`, `~/Dropbox/scripts/`.
 - **Laptop infra:** `~/code/infra/` (graphene crashes, disk space, network, etc.)
