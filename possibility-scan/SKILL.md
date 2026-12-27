@@ -1,6 +1,6 @@
 ---
 name: possibility-scan
-description: "Use when the chosen goal, audience, scale, or approach may hide better opportunities; when new capabilities or setup changes could unlock disproportionate value; or when surprising outcomes merit reframing. Skip routine execution."
+description: "Use when the chosen goal, audience, scale, or approach may hide better opportunities; when new capabilities or setup changes could unlock disproportionate value; when surprising outcomes merit reframing; or before delivering something others may rely on. Skip routine execution."
 ---
 
 Expand the solution space before optimizing within it. Find opportunities the user may not know to ask about, not just improvements to the chosen approach.
@@ -13,7 +13,7 @@ Expand the solution space before optimizing within it. Find opportunities the us
 - **DEPRECIATE:** By the time this pays off, what constraints, costs, skills, features, or advantages might have disappeared or become ubiquitous? What becomes scarce instead? Avoid investing heavily in transient limitations. Prefer assets that become more valuable as capabilities improve.
 - **AMPLIFY:** What limits success? What small changes (or larger investments with repeated benefits) to position (arena, access, authority, relationships, resources) or environment (space, interaction, incentives, defaults, friction, information, timing) could disproportionately improve the outcome?
 - **REFRAME:** Are we optimizing the wrong outcome? Could apparent failure, friction, or imperfection instead create learning, trust, connection, or opportunity?
-- **PREVENT:** What did we miss that might cause avoidable failure? Before hard-to-reverse commitments, can we afford failure given our slack, alternatives, or exits? Fix what matters or limit what we commit - but don't delay cheap, reversible experiments for ideal conditions.
+- **PREVENT:** What did we miss that might cause avoidable failure? Before hard-to-reverse commitments, can we afford failure given our slack, alternatives, or exits? Fix what matters or limit what we commit - but don't delay cheap, reversible experiments for ideal conditions. Then assume it works exactly as hoped, at today's size. Would we still want it? What will be hard to ask for, stop or undo by then? Settle only that now.
 
 These are prompts for judgment, not a mandatory checklist. Change the order when the task's stakes or risks warrant it.
 
