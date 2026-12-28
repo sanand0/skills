@@ -10,7 +10,7 @@ llm models list
 llm keys get openrouter
 llm --system 'Speak German' 'Hi'
 llm --fragment a.txt --fragment https://example.org/ --fragment "User prompt fragment" --system-fragment system-prompt.txt
-llm --attachment audio.opus --model gemini-3-flash-preview 'Transcribe audio'
+llm --attachment audio.opus --model gemini-3.8-flash 'Transcribe audio'
 llm -a a.png -a b.png -s "OCR images"
 llm --schema "{... JSON schema ...}" '...'  # use JSON schema
 llm --usage 'Hi'  # show token usage
