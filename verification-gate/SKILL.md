@@ -7,7 +7,7 @@ Verification is not re-reading to evaluate. It's getting an INDEPENDENT SIGNAL a
 
 0. Scope it.
    If it's unfalsifiable or trivial, skip.
-   If it's high stakes or irreversibile, go deep.
+   If it's high stakes or irreversible, go deep.
    Focus on the few claims the conclusion mainly depends on.
 
 1. Reconstruct the spec - before checking the answer is right, check it answers the question.
@@ -57,7 +57,7 @@ Verification is not re-reading to evaluate. It's getting an INDEPENDENT SIGNAL a
 
 8. Report calibrated.
    State what you checked and how (executed / sourced / recomputed vs. merely reasoned), what survived, and what is still uncertain or unverified. Confidence tracks the _weakest critical unit_, not the average. A clean pass is a real result - say "checked X, Y, Z; holds" plainly. Never report "verified" for anything you only re-read.
-   If safety depends on someone acting later ("delete this before tonight's sync"), make it safe now if that is reversible and in scope. Otherwise put it first, with the deadline, and offer to check afterwards.
+   If something is exposed now (leaked key, private data on an open page) or safety depends on someone acting later ("delete this before tonight's sync"), make it safe now if reversible and in scope. Else reply in the FIRST line (not end): what, where, what to do, by when. Offer to check afterwards.
 
 Hard rules:
 

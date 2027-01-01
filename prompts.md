@@ -1,5 +1,19 @@
 # Prompts
 
+## Update verification-gate
+
+<!--
+cd ~/code/skills
+claude --model opus --effort high
+-->
+
+Read https://x.com/BHolmesDev/status/2138010573598032078?s=19
+Feel free to use my logged in Edge browser via CDP on localhost:9222. Use devtools skill, prefer background browsing.
+Based on this, and the actual usage of verification-gate (see ~/Documents/{chatgpt,claude}, ~/.codex, ~/.claude), does it need revisions? What and why? Any other skills need revising?
+Fix what you’re sure about and list the rest for me to review.
+
+<!-- claude --resume c5244772-fb88-46ae-a545-664f0187dfa0 -->
+
 ## Update multiple skills
 
 <!-- Review Skills: https://chatgpt.com/c/6b1e166c-c390-83ec-ac87-6b1629daf35d (Sun 13 Dec 2026, 11:52 AM SGT) -->
