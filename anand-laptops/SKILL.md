@@ -6,12 +6,12 @@ description: Find Anand's own files, notes, past ChatGPT/Claude chats, coding-ag
 # Machines
 
 - **Pick the machine that owns the state** unless explicit told.
-  - Personal archives: graphene.
+  - Personal archives: graphene. Exception: older mail (`~/Documents/Mail/`) is only on Plutonium.
   - Plutonium's Windows/WSL setup, browser, native agent sessions, uncommitted work: Plutonium.
   - Graphene offline: Plutonium's mirrors (see Sync). Cross-machine questions: both.
 - **Connect via** the first that works: @LocalMCP2 > @Plutonium > @Remote Desktop Commander (graphene > Plutonium).
   - @LocalMCP2: graphene, in Docker with only important folders mounted, some read-only.
-  - @Plutonium: Windows, in Git Bash, as administrator with full access. It reads graphene's mirrors, but edits there to `~/Documents`, `~/r2` or `~/Music` never reach graphene.
+  - @Plutonium: Windows, in Git Bash, as administrator with full access. It reads graphene's mirrors, but edits there to `~/Documents`, `~/r2` or `~/Music` never reach graphene. `~/Documents/Mail` is Plutonium's own.
 - Name the sources you couldn't reach. Unreachable is not the same as absent.
 - **Paths:**
   - Prefer `"$HOME/..."` over `~` which works on bash AND PowerShell. Desktop Commander's file tools accept `~/...` on both machines.
@@ -20,7 +20,7 @@ description: Find Anand's own files, notes, past ChatGPT/Claude chats, coding-ag
   - `~/Dropbox` syncs live.
   - `~/code`, git push and fetch. Check branch and status.
   - `~/Documents/straive`: one drivegit repo; `drivegit status/add/commit/sync` from anywhere; respect .gitignore and publish only approved results.
-  - `~/Documents`, `~/r2`, `~/Music` -> `C:\` and linked from `~`
+  - `~/Documents` (except `Mail/`), `~/r2`, `~/Music` -> `C:\` and linked from `~`
   - Graphene agent history → `C:\graphene\{.codex,.claude,.copilot}`. Plutonium's native agent sessions, browser state and `~/r2` remain separate.
   - TDS data → same paths under `~/code`: `exam/dumps`, `exam/.private`, `tds-network-games/.private`
 
@@ -58,10 +58,10 @@ Search, don't construct filenames: exports rewrite titles (`|`→`_`, `-`→spac
   - Live: `gws`. The default account is s.anand@straive.com (`~/.config/gws`).
   - For root.node@gmail.com or anand@study.iitm.ac.in, set `GOOGLE_WORKSPACE_CLI_CONFIG_DIR` to `~/.config/gws-<account>`.
   - History: `~/Documents/data/<account>/` covers mail, chat and calendar. For Drive, use `gws`.
-  - Older mail: `~/Documents/Mail/` (its README explains the index).
+  - Older mail (2004-2025): `~/Documents/Mail/` on Plutonium only (its README explains the index). Personal Gmail from before 2018 is only here, not in live Gmail. Offsite copy: `hetzner:/home/Mail/`.
 - **Personal and financial details:** `~/Dropbox/Anand/`
 - **ChatGPT, Claude and Gemini conversations:** `~/Documents/chatgpt/`, `~/Documents/claude/`, `~/Documents/gemini/`.
-- **WhatsApp, browsing, LinkedIn, phone, extension data:** `~/Documents/data/` for archives (see README.md); `~/code/scripts/README.md` for current builders/query CLIs.
+- **WhatsApp, browsing, LinkedIn, phone, extension data:** `~/Documents/data/` for archives (see README.md; phone pictures from before 2026 are in `whatsapp/phone-media/`); `~/code/scripts/README.md` for current builders/query CLIs.
 - **Twitter/X posts:** `uvx --from twitter-cli twitter -c tweet '<URL or ID>' --json`. On Plutonium bash: `source ~/.twitter-auth` and `export PYTHONUTF8=1` first.
 - **Coding-agent sessions:** `uv run "$HOME/code/scripts/agentlog.py" codex ls --search 'WORD' --since YYYY-MM-DD` (or `claude` / `copilot`); then open one session (`--help`). On Plutonium also search `--root C:/graphene/.codex` (`.claude`, `.copilot`).
 - **IITM TDS:** course `~/code/tools-in-data-science-public/`; questions/results `~/code/exam/` (+ `dumps/`); games/submissions `~/code/tds-network-games/` (+ `.private/`); feedback in WhatsApp TDS groups, IITM mail/chat, transcripts, `~/code/discourse-scraper/`.
