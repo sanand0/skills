@@ -1,6 +1,6 @@
 # Prompts
 
-## Update verification-gate
+## Update verification-gate, 01 Jan 2027
 
 <!--
 cd ~/code/skills

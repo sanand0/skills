@@ -37,15 +37,16 @@ Docs:
 Tests:
 
 - When tests exist, or writing new code, add and run tests first
-- Use existing commands and environment - don't reconstruct dependencies ad hoc
+- Reuse existing commands and environment. Minimize new dependencies
 - Run minimal existing tests for changed behavior. Extend relevant existing tests before creating new test/file
 - Lint/format only files you changed. Don't auto-format legacy code unless asked
-- Test final outputs, not just the source / intermediates
 - Build mocks / fixtures from captured real output (anonymized), not memory. Test on real path once
 - Test user-visible front-end changes with:
   - DOM/source checks for behavior: interactions, navigation, overlaps, cut-off elements, readability, colour/font size count, ...
   - Screenshots for appearance changes: responsive layout, overlaps, contrast & visibility, visual impact, ...
   - Lighthouse audit via Chrome DevTools MCP else `npx -y lighthouse@latest`: when semantics, controls, colors, performance changes
+- For browser debugging, use the `devtools` skill.
+- Prefer `file://` when a server isn't required. Use `<name>.localhost:<port>` for isolation. Or bind distinct `127.0.0.0/8` IPs to reuse the same port.
 - Keep tests fast
 - Never say "verified" without evidence. List changes, validations with results, and remaining risks/unknowns
 
@@ -107,6 +108,3 @@ Preferred JS style:
 - Show loading/pending state for user-visible async operations
 - Handle expected/recoverable errors where they occur; let unexpected errors propagate to a top-level handler
 - Prefer `textContent`/DOM APIs for untrusted content; never interpolate untrusted data into `innerHTML`
-
-For browser debugging, use the `devtools` skill.
-For single-page HTML, prefer `file://` when a server isn't required.
